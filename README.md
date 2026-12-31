@@ -1,6 +1,10 @@
 # Yaovon SEO & GEO Toolkit
 
-Check a saved product page before it goes live. This offline Python tool flags ten items an export team can review. It needs **Python 3.10+**, no packages, no account and no network access.
+**[Open the free browser checker](https://shizijieadi-a11y.github.io/yaovon-seo-geo-toolkit/)** · [Download the standalone HTML](https://github.com/shizijieadi-a11y/yaovon-seo-geo-toolkit/raw/refs/heads/main/docs/index.html)
+
+Choose English, 简体中文 or 繁體中文. Try the example, select a saved UTF-8 HTML page or paste its source. The checker reads up to 3 MB locally and exports a plain-text report. It does not fetch URLs or send your page to a server. For offline use, open the downloaded HTML file in your browser. Review reports for sensitive text before sharing.
+
+For batch checks, the Python version below needs **Python 3.10+** and no packages. Both versions check the same ten areas. Browser parsing and text matching can differ. Use the CLI with --url to check against a specific expected URL.
 
 ## Try a 30-second example
 
